@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets & Environment
+.env
+.env.local
+
+# User workspace & private application drafts
+workspace/
+drafts/
+fellowship_tracker.json
+fellowship_tracker.csv
+fellowship_tracker.xlsx
+fellowship_deadlines.ics
+
+# OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

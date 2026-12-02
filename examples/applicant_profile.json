@@ -1,0 +1,84 @@
+{
+  "name": "Maya Lin",
+  "email": "maya.lin@example.edu",
+  "affiliation": "State University",
+  "degree_level": "undergrad",
+  "target_degree": "phd",
+  "citizenship": ["US"],
+  "is_international_in_us": false,
+  "field": "cs_ai",
+  "gpa": 3.88,
+  "research_topics": [
+    "interpretable machine learning",
+    "scientific computing",
+    "AI for healthcare",
+    "robot manipulation"
+  ],
+  "skills": ["Python", "PyTorch", "C++", "MuJoCo", "HPC/Slurm", "LaTeX"],
+  "broader_impacts": [
+    "Founded a free weekend Python & ML bootcamp reaching 140+ first-generation undergraduates.",
+    "Published open-source reproducible benchmarks used by 12 student teams."
+  ],
+  "publications": [
+    "Lin et al., Calibrated Uncertainty in Low-Resource Clinical Triage (Workshop Paper, 2026)"
+  ],
+  "preferred_host_countries": ["US", "UK", "CH", "CA", "EU"],
+  "story_bank": [
+    {
+      "theme": "research_vision",
+      "title": "Calibrated ML for Low-Resource Clinical Triage",
+      "summary": "Designed a lightweight uncertainty-aware neural classifier that flags out-of-distribution clinical scans rather than failing silently.",
+      "evidence": [
+        "Reduced high-confidence misclassifications by 34% on shifted hospital datasets",
+        "Released open-source PyTorch repo with reproducible evaluation scripts"
+      ],
+      "tags": ["intellectual merit", "methodology", "research question", "innovation", "ai"]
+    },
+    {
+      "theme": "broader_impacts",
+      "title": "First-Gen Open Research Bootcamp",
+      "summary": "Organized a semester-long peer mentorship and coding series helping community-college transfer students land their first research labs.",
+      "evidence": [
+        "140+ participating students across 3 semesters",
+        "19 mentees secured paid summer research internships or REUs"
+      ],
+      "tags": ["broader impacts", "leadership", "community impact", "improving lives", "civic mindset"]
+    },
+    {
+      "theme": "origin_story",
+      "title": "Bridging Clinical Bottlenecks and Open-Source Science",
+      "summary": "Growing up translating medical instructions for family members motivated a career building transparent, verifiable AI tools for resource-constrained clinics.",
+      "evidence": [
+        "Co-designed evaluation rubric with 2 local clinic nurses",
+        "Presented accessible findings at regional student symposium"
+      ],
+      "tags": ["personal story", "future goals", "independence of thought", "social impact"]
+    }
+  ],
+  "recommenders": [
+    {
+      "name": "Dr. Elena Vance",
+      "email": "evance@example.edu",
+      "title": "Associate Professor of Computer Science",
+      "institution": "State University",
+      "relationship": "Undergraduate Research Advisor (2 years)",
+      "strengths_to_highlight": ["independent experimental design", "intellectual merit", "writing clarity"]
+    },
+    {
+      "name": "Dr. Marcus Sterling",
+      "email": "msterling@example.edu",
+      "title": "Professor of Biomedical Engineering",
+      "institution": "State University",
+      "relationship": "Co-author & Clinical Triage Collaborator",
+      "strengths_to_highlight": ["interdisciplinary collaboration", "broader impacts", "scientific rigor"]
+    },
+    {
+      "name": "Dr. Priya Nair",
+      "email": "pnair@example.edu",
+      "title": "Director of Undergraduate Research",
+      "institution": "State University",
+      "relationship": "Faculty Sponsor for First-Gen Bootcamp",
+      "strengths_to_highlight": ["purposeful leadership", "mentorship", "community building"]
+    }
+  ]
+}

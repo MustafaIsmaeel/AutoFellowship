@@ -1,0 +1,861 @@
+[
+  {
+    "fellowship_id": "nsf-grfp",
+    "name": "NSF Graduate Research Fellowship Program (GRFP)",
+    "sponsor": "National Science Foundation",
+    "category": "graduate_fellowship",
+    "degree_levels": ["undergrad", "masters", "phd"],
+    "citizenship": ["US", "US_PR"],
+    "fields": ["stem", "cs_ai", "engineering", "biomedical", "social_sciences"],
+    "host_countries": ["US"],
+    "funding_summary": "3 years of $37,000/yr stipend + $16,000/yr cost-of-education allowance",
+    "award_value_usd_est": 159000,
+    "typical_deadline_month": 10,
+    "typical_deadline_day": 18,
+    "deadline_notes": "Mid-October (exact date varies by discipline).",
+    "min_gpa": null,
+    "letters_required": 3,
+    "requires_nomination": false,
+    "url": "https://www.nsfgrfp.org/",
+    "summary": "Flagship US graduate fellowship supporting early-career STEM researchers based on Intellectual Merit and Broader Impacts.",
+    "tags": ["research", "phd", "broader-impacts", "intellectual-merit", "stem"],
+    "essay_prompts": [
+      {
+        "name": "Personal, Relevant Background and Future Goals Statement",
+        "prompt": "Describe your personal and educational background, research experiences, motivation, and future goals addressing both Intellectual Merit and Broader Impacts (3 pages max).",
+        "word_limit": 1500,
+        "rubric_criteria": ["intellectual merit", "broader impacts", "research experience", "future goals"]
+      },
+      {
+        "name": "Graduate Research Plan Statement",
+        "prompt": "Present an original research topic including hypothesis, methods, expected outcomes, and broader impacts (2 pages max).",
+        "word_limit": 1000,
+        "rubric_criteria": ["research question", "methodology", "intellectual merit", "broader impacts"]
+      }
+    ]
+  },
+  {
+    "fellowship_id": "ndseg",
+    "name": "NDSEG Fellowship (National Defense Science & Engineering Graduate)",
+    "sponsor": "U.S. Department of Defense",
+    "category": "graduate_fellowship",
+    "degree_levels": ["undergrad", "masters", "phd"],
+    "citizenship": ["US"],
+    "fields": ["stem", "cs_ai", "engineering", "biomedical"],
+    "host_countries": ["US"],
+    "funding_summary": "Full tuition & fees + ~$43,200/yr stipend for 3 years + travel/health allowance",
+    "award_value_usd_est": 200000,
+    "typical_deadline_month": 11,
+    "typical_deadline_day": 15,
+    "deadline_notes": "Typically early-to-mid November annually.",
+    "min_gpa": null,
+    "letters_required": 3,
+    "requires_nomination": false,
+    "url": "https://ndseg.sysplus.com/",
+    "summary": "Supports US doctoral students in defense-relevant science, computing, and engineering fields with zero service obligation.",
+    "tags": ["phd", "stem", "engineering", "computing", "full-tuition"],
+    "essay_prompts": [
+      {
+        "name": "Research Proposal",
+        "prompt": "Describe your proposed doctoral research, technical approach, and alignment with DoD Broad Agency Announcement research areas.",
+        "word_limit": 1200,
+        "rubric_criteria": ["technical merit", "research methodology", "innovation", "alignment"]
+      }
+    ]
+  },
+  {
+    "fellowship_id": "doe-csgf",
+    "name": "DOE Computational Science Graduate Fellowship (CSGF)",
+    "sponsor": "U.S. Department of Energy / Krell Institute",
+    "category": "graduate_fellowship",
+    "degree_levels": ["undergrad", "phd"],
+    "citizenship": ["US", "US_PR"],
+    "fields": ["cs_ai", "stem", "engineering"],
+    "host_countries": ["US"],
+    "funding_summary": "Full tuition + $45,000/yr stipend for up to 4 years + 12-week national lab practicum",
+    "award_value_usd_est": 260000,
+    "typical_deadline_month": 1,
+    "typical_deadline_day": 16,
+    "deadline_notes": "Mid-January annually.",
+    "min_gpa": null,
+    "letters_required": 3,
+    "requires_nomination": false,
+    "url": "https://www.krellinst.org/csgf/",
+    "summary": "Premier PhD fellowship for students using high-performance computing, scientific ML, and applied math to solve science & engineering problems.",
+    "tags": ["hpc", "scientific-computing", "ai", "national-lab", "phd"],
+    "essay_prompts": [
+      {
+        "name": "Program of Study & Research Essay",
+        "prompt": "Explain your computational science goals, interdisciplinary coursework plan, and how HPC/computing advances your target scientific domain.",
+        "word_limit": 1200,
+        "rubric_criteria": ["computational science", "interdisciplinary plan", "research goals", "impact"]
+      }
+    ]
+  },
+  {
+    "fellowship_id": "hertz-fellowship",
+    "name": "Hertz Foundation Graduate Fellowship",
+    "sponsor": "Fannie and John Hertz Foundation",
+    "category": "graduate_fellowship",
+    "degree_levels": ["undergrad", "phd"],
+    "citizenship": ["US", "US_PR"],
+    "fields": ["stem", "cs_ai", "engineering", "biomedical"],
+    "host_countries": ["US"],
+    "funding_summary": "Up to 5 years of full tuition + ~$38,000/yr stipend + lifelong fellow network",
+    "award_value_usd_est": 250000,
+    "typical_deadline_month": 10,
+    "typical_deadline_day": 25,
+    "deadline_notes": "Late October annually; followed by technical interviews.",
+    "min_gpa": null,
+    "letters_required": 4,
+    "requires_nomination": false,
+    "url": "https://www.hertzfoundation.org/the-fellowship/",
+    "summary": "Highly selective 5-year PhD fellowship for applied physical, biological, and engineering scientists tackling high-impact real-world problems.",
+    "tags": ["phd", "applied-science", "innovation", "technical-interview"],
+    "essay_prompts": [
+      {
+        "name": "Applied Science Vision & Problem Solving Essay",
+        "prompt": "Discuss your most significant technical contribution and the long-term scientific or societal problem you want your PhD to address.",
+        "word_limit": 1000,
+        "rubric_criteria": ["technical depth", "originality", "real-world impact", "leadership"]
+      }
+    ]
+  },
+  {
+    "fellowship_id": "knight-hennessy",
+    "name": "Knight-Hennessy Scholars at Stanford University",
+    "sponsor": "Stanford University",
+    "category": "international_fellowship",
+    "degree_levels": ["undergrad", "masters", "phd"],
+    "citizenship": ["any", "international", "US"],
+    "fields": ["any", "stem", "cs_ai", "engineering", "biomedical", "humanities", "social_sciences"],
+    "host_countries": ["US"],
+    "funding_summary": "Full tuition + living & academic stipend for up to 3 years of graduate study at Stanford",
+    "award_value_usd_est": 240000,
+    "typical_deadline_month": 10,
+    "typical_deadline_day": 9,
+    "deadline_notes": "Early October annually (separate from Stanford graduate department application).",
+    "min_gpa": null,
+    "letters_required": 2,
+    "requires_nomination": false,
+    "url": "https://knight-hennessy.stanford.edu/",
+    "summary": "Open to citizens of ALL countries applying to any Stanford graduate program (PhD, MS, MD, JD, MBA); evaluates independence of thought, purposeful leadership, and civic mindset.",
+    "tags": ["international", "leadership", "stanford", "multidisciplinary", "full-funding"],
+    "essay_prompts": [
+      {
+        "name": "Connect the Dots Essay",
+        "prompt": "Connect the dots: How have the influences in your life shaped you? (600 words max)",
+        "word_limit": 600,
+        "rubric_criteria": ["independence of thought", "personal story", "self-reflection", "values"]
+      },
+      {
+        "name": "Leadership & Civic Mindset Short Answers",
+        "prompt": "Describe how you will use your Stanford graduate education to advance purposeful leadership and serve your community.",
+        "word_limit": 400,
+        "rubric_criteria": ["purposeful leadership", "civic mindset", "community impact"]
+      }
+    ]
+  },
+  {
+    "fellowship_id": "gates-cambridge",
+    "name": "Gates Cambridge Scholarship",
+    "sponsor": "Bill & Melinda Gates Foundation / University of Cambridge",
+    "category": "international_fellowship",
+    "degree_levels": ["undergrad", "masters", "phd"],
+    "citizenship": ["international", "US"],
+    "fields": ["any", "stem", "cs_ai", "engineering", "biomedical", "humanities", "social_sciences"],
+    "host_countries": ["UK"],
+    "funding_summary": "Full Cambridge tuition + maintenance allowance (~£21,000/yr) + airfare & visa costs",
+    "award_value_usd_est": 180000,
+    "typical_deadline_month": 10,
+    "typical_deadline_day": 15,
+    "deadline_notes": "Mid-October for US citizens; early December or January (course-dependent) for non-US international applicants. Open to all non-UK citizens.",
+    "min_gpa": null,
+    "letters_required": 3,
+    "requires_nomination": false,
+    "url": "https://www.gatescambridge.org/",
+    "summary": "Full-cost postgraduate scholarship at the University of Cambridge for outstanding applicants from outside the UK committed to improving the lives of others.",
+    "tags": ["international", "cambridge", "uk", "leadership", "social-impact"],
+    "essay_prompts": [
+      {
+        "name": "Gates Cambridge Statement",
+        "prompt": "Explain why you are applying for a Gates Cambridge Scholarship and how you meet the four criteria: academic excellence, fit with course, commitment to improving lives of others, and leadership potential (500 words max).",
+        "word_limit": 500,
+        "rubric_criteria": ["academic excellence", "course fit", "improving lives", "leadership"]
+      }
+    ]
+  },
+  {
+    "fellowship_id": "fulbright-us-student",
+    "name": "Fulbright U.S. Student Program (Study/Research Award)",
+    "sponsor": "U.S. Department of State / IIE",
+    "category": "international_fellowship",
+    "degree_levels": ["undergrad", "masters", "phd"],
+    "citizenship": ["US"],
+    "fields": ["any", "stem", "cs_ai", "engineering", "biomedical", "humanities", "social_sciences"],
+    "host_countries": ["international"],
+    "funding_summary": "Round-trip airfare + monthly living stipend + health benefits for 8-12 months abroad",
+    "award_value_usd_est": 35000,
+    "typical_deadline_month": 10,
+    "typical_deadline_day": 8,
+    "deadline_notes": "Early October national deadline (campus deadlines are typically August-September).",
+    "min_gpa": null,
+    "letters_required": 3,
+    "requires_nomination": false,
+    "url": "https://us.fulbrightonline.org/",
+    "summary": "Funds an academic year of independent research or graduate study in 140+ partner countries fostering cultural exchange.",
+    "tags": ["international", "research-abroad", "cultural-exchange", "diplomacy"],
+    "essay_prompts": [
+      {
+        "name": "Statement of Grant Purpose",
+        "prompt": "Describe what you plan to do, where you will conduct the research, why the host country is essential, and how it is feasible within the grant period (2 pages max).",
+        "word_limit": 1000,
+        "rubric_criteria": ["feasibility", "host country fit", "research plan", "cultural engagement"]
+      },
+      {
+        "name": "Personal Statement",
+        "prompt": "Share the narrative of your background, experiences, and personal qualities that prepare you for a Fulbright grant (1 page max).",
+        "word_limit": 550,
+        "rubric_criteria": ["personal story", "adaptability", "community engagement"]
+      }
+    ]
+  },
+  {
+    "fellowship_id": "fulbright-foreign-student",
+    "name": "Fulbright Foreign Student Program",
+    "sponsor": "U.S. Department of State / Binational Commissions",
+    "category": "international_fellowship",
+    "degree_levels": ["undergrad", "masters", "phd"],
+    "citizenship": ["international"],
+    "fields": ["any", "stem", "cs_ai", "engineering", "biomedical", "humanities", "social_sciences"],
+    "host_countries": ["US"],
+    "funding_summary": "Tuition support + living stipend + airfare + health coverage for graduate study/research in the US",
+    "award_value_usd_est": 70000,
+    "typical_deadline_month": 5,
+    "typical_deadline_day": 15,
+    "deadline_notes": "Deadlines vary widely by home country (February-October); check your local Fulbright Commission/US Embassy.",
+    "min_gpa": null,
+    "letters_required": 3,
+    "requires_nomination": false,
+    "url": "https://foreign.fulbrightonline.org/",
+    "summary": "Enables international graduate students and young professionals from 160+ countries to study and conduct research in the United States.",
+    "tags": ["international", "study-in-us", "masters", "phd", "exchange"],
+    "essay_prompts": [
+      {
+        "name": "Study/Research Objectives",
+        "prompt": "Provide a clear, detailed description of your academic and research objectives in the US and how they connect to impact in your home country.",
+        "word_limit": 800,
+        "rubric_criteria": ["study objectives", "research readiness", "home-country impact"]
+      }
+    ]
+  },
+  {
+    "fellowship_id": "soros-new-americans",
+    "name": "Paul & Daisy Soros Fellowships for New Americans",
+    "sponsor": "Paul & Daisy Soros Foundation",
+    "category": "graduate_fellowship",
+    "degree_levels": ["undergrad", "masters", "phd"],
+    "citizenship": ["US", "US_PR", "DACA"],
+    "fields": ["any", "stem", "cs_ai", "engineering", "biomedical", "humanities", "social_sciences"],
+    "host_countries": ["US"],
+    "funding_summary": "Up to $90,000 over 2 years (tuition + maintenance grant) for immigrants & children of immigrants",
+    "award_value_usd_est": 90000,
+    "typical_deadline_month": 10,
+    "typical_deadline_day": 31,
+    "deadline_notes": "Late October annually; applicant must be a New American (immigrant or child of immigrants) aged 30 or younger.",
+    "min_gpa": null,
+    "letters_required": 3,
+    "requires_nomination": false,
+    "url": "https://www.pdsoros.org/",
+    "summary": "Premier graduate fellowship honoring the contributions of immigrants and children of immigrants across every academic field in the US.",
+    "tags": ["new-americans", "immigrants", "daca", "graduate", "multidisciplinary"],
+    "essay_prompts": [
+      {
+        "name": "New American Experience Essay",
+        "prompt": "Tell us about your experiences as a New American and how they shaped your values, creativity, and future contributions (1,000 words max).",
+        "word_limit": 1000,
+        "rubric_criteria": ["new american identity", "creativity", "initiative", "public contribution"]
+      }
+    ]
+  },
+  {
+    "fellowship_id": "gem-fellowship",
+    "name": "National GEM Consortium Fellowship",
+    "sponsor": "National GEM Consortium",
+    "category": "graduate_fellowship",
+    "degree_levels": ["undergrad", "masters", "phd"],
+    "citizenship": ["US", "US_PR"],
+    "fields": ["stem", "cs_ai", "engineering"],
+    "host_countries": ["US"],
+    "funding_summary": "Full tuition + stipend ($16,000+ MS / PhD) + paid summer industry/lab internship",
+    "award_value_usd_est": 110000,
+    "typical_deadline_month": 11,
+    "typical_deadline_day": 15,
+    "deadline_notes": "Mid-November annually (priority review begins in October).",
+    "min_gpa": 2.8,
+    "letters_required": 3,
+    "requires_nomination": false,
+    "url": "https://www.gemfellowship.org/",
+    "summary": "Increases participation of underrepresented groups in MS and PhD engineering and applied science programs through employer sponsorships and paid internships.",
+    "tags": ["engineering", "stem", "internship", "diversity", "masters", "phd"],
+    "essay_prompts": [
+      {
+        "name": "Statement of Purpose",
+        "prompt": "Describe your engineering/science career goals, research or project experience, and commitment to broadening participation in STEM.",
+        "word_limit": 800,
+        "rubric_criteria": ["technical readiness", "career goals", "broadening participation"]
+      }
+    ]
+  },
+  {
+    "fellowship_id": "quad-fellowship",
+    "name": "Quad Fellowship",
+    "sponsor": "Institute of International Education (IIE)",
+    "category": "international_fellowship",
+    "degree_levels": ["undergrad", "masters", "phd"],
+    "citizenship": ["US", "AU", "IN", "JP", "ASEAN"],
+    "fields": ["stem", "cs_ai", "engineering", "biomedical"],
+    "host_countries": ["US", "JP"],
+    "funding_summary": "$40,000 academic award + cross-cultural STEM leadership network",
+    "award_value_usd_est": 40000,
+    "typical_deadline_month": 3,
+    "typical_deadline_day": 15,
+    "deadline_notes": "Typically spring annually; open to citizens of Australia, India, Japan, the US, and Southeast Asian countries.",
+    "min_gpa": null,
+    "letters_required": 3,
+    "requires_nomination": false,
+    "url": "https://www.quadfellowship.org/",
+    "summary": "Supports exceptional STEM graduate students building social-impact innovation across the Indo-Pacific and US.",
+    "tags": ["stem", "international", "social-impact", "policy", "leadership"],
+    "essay_prompts": [
+      {
+        "name": "STEM for Social Good Essay",
+        "prompt": "Explain how your STEM graduate work can create positive social impact and cross-border collaboration.",
+        "word_limit": 750,
+        "rubric_criteria": ["academic excellence", "social impact", "collaboration", "leadership"]
+      }
+    ]
+  },
+  {
+    "fellowship_id": "aauw-international",
+    "name": "AAUW International Fellowships",
+    "sponsor": "American Association of University Women",
+    "category": "international_fellowship",
+    "degree_levels": ["masters", "phd", "postdoc"],
+    "citizenship": ["international"],
+    "fields": ["any", "stem", "cs_ai", "engineering", "biomedical", "humanities", "social_sciences"],
+    "host_countries": ["US"],
+    "funding_summary": "$20,000 (Master's) / $25,000 (PhD) / $50,000 (Postdoc) for women non-US citizens studying in the US",
+    "award_value_usd_est": 25000,
+    "typical_deadline_month": 11,
+    "typical_deadline_day": 15,
+    "deadline_notes": "Mid-November annually; open to women who are not US citizens or permanent residents.",
+    "min_gpa": null,
+    "letters_required": 3,
+    "requires_nomination": false,
+    "url": "https://www.aauw.org/resources/programs/fellowships-grants/current-opportunities/international/",
+    "summary": "Funds full-time graduate or postdoctoral study/research in the US for women international scholars committed to advancing women and girls.",
+    "tags": ["international", "women-in-academia", "masters", "phd", "postdoc"],
+    "essay_prompts": [
+      {
+        "name": "Narrative & Community Impact Statement",
+        "prompt": "Detail your academic/research plan, prior achievements, and how your work will uplift communities in your home country.",
+        "word_limit": 1000,
+        "rubric_criteria": ["scholarly merit", "community commitment", "feasibility"]
+      }
+    ]
+  },
+  {
+    "fellowship_id": "clarendon-oxford",
+    "name": "Clarendon Fund Scholarships at University of Oxford",
+    "sponsor": "University of Oxford",
+    "category": "international_fellowship",
+    "degree_levels": ["undergrad", "masters", "phd"],
+    "citizenship": ["any", "international", "US", "UK"],
+    "fields": ["any", "stem", "cs_ai", "engineering", "biomedical", "humanities", "social_sciences"],
+    "host_countries": ["UK"],
+    "funding_summary": "Full Oxford course fees + generous annual living grant (~£19,237+/yr); automatic consideration",
+    "award_value_usd_est": 150000,
+    "typical_deadline_month": 12,
+    "typical_deadline_day": 3,
+    "deadline_notes": "December or January Oxford graduate admissions deadline—no separate scholarship form required!",
+    "min_gpa": null,
+    "letters_required": 3,
+    "requires_nomination": false,
+    "url": "https://www.ox.ac.uk/clarendon",
+    "summary": "Oxford's flagship merit-based scholarship open to ALL nationalities across all graduate courses; applicants are automatically considered when applying by the December/January deadline.",
+    "tags": ["international", "oxford", "uk", "automatic-consideration", "full-funding"],
+    "essay_prompts": [
+      {
+        "name": "Oxford Statement of Purpose / Research Proposal",
+        "prompt": "Demonstrate academic excellence, research potential, and fit with your chosen Oxford department and prospective supervisor.",
+        "word_limit": 1000,
+        "rubric_criteria": ["academic excellence", "research potential", "department fit"]
+      }
+    ]
+  },
+  {
+    "fellowship_id": "eth-esop",
+    "name": "ETH Zurich Excellence Scholarship & Opportunity Programme (ESOP)",
+    "sponsor": "ETH Zurich",
+    "category": "international_fellowship",
+    "degree_levels": ["undergrad"],
+    "citizenship": ["any", "international", "US", "EU"],
+    "fields": ["stem", "cs_ai", "engineering"],
+    "host_countries": ["CH"],
+    "funding_summary": "Full tuition waiver + CHF 12,000/semester living & study grant for Master's degree at ETH Zurich",
+    "award_value_usd_est": 55000,
+    "typical_deadline_month": 11,
+    "typical_deadline_day": 30,
+    "deadline_notes": "End of November annually alongside ETH Master's application.",
+    "min_gpa": 3.7,
+    "letters_required": 2,
+    "requires_nomination": false,
+    "url": "https://ethz.ch/students/en/studies/financial/scholarships/excellencescholarship.html",
+    "summary": "Supports top-10% undergraduate graduates worldwide pursuing a Master's degree at ETH Zurich.",
+    "tags": ["international", "switzerland", "masters", "stem", "eth-zurich"],
+    "essay_prompts": [
+      {
+        "name": "Master's Thesis Pre-Proposal",
+        "prompt": "Write an independent pre-proposal for your intended Master's thesis topic at ETH Zurich (1-2 pages).",
+        "word_limit": 900,
+        "rubric_criteria": ["originality", "scientific rigor", "methodology", "eth fit"]
+      }
+    ]
+  },
+  {
+    "fellowship_id": "erasmus-mundus",
+    "name": "Erasmus Mundus Joint Masters Scholarships (EMJM)",
+    "sponsor": "European Commission",
+    "category": "international_fellowship",
+    "degree_levels": ["undergrad"],
+    "citizenship": ["any", "international", "US", "EU"],
+    "fields": ["any", "stem", "cs_ai", "engineering", "biomedical", "humanities", "social_sciences"],
+    "host_countries": ["EU"],
+    "funding_summary": "Full tuition + €1,400/month living allowance + travel/installation across 2-3 European universities",
+    "award_value_usd_est": 50000,
+    "typical_deadline_month": 1,
+    "typical_deadline_day": 15,
+    "deadline_notes": "Most consortium programs close between December and March annually.",
+    "min_gpa": null,
+    "letters_required": 2,
+    "requires_nomination": false,
+    "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+    "summary": "Open to students worldwide for 2-year international Master's programs jointly delivered by multiple European universities.",
+    "tags": ["international", "europe", "masters", "mobility", "full-funding"],
+    "essay_prompts": [
+      {
+        "name": "Motivation Letter",
+        "prompt": "Explain your academic readiness, why this specific multi-country consortium matches your goals, and your post-graduation trajectory.",
+        "word_limit": 800,
+        "rubric_criteria": ["academic fit", "international motivation", "career plan"]
+      }
+    ]
+  },
+  {
+    "fellowship_id": "daad-research-grants",
+    "name": "DAAD Research Grants for Doctoral Candidates & Young Academics",
+    "sponsor": "German Academic Exchange Service (DAAD)",
+    "category": "international_fellowship",
+    "degree_levels": ["masters", "phd", "postdoc"],
+    "citizenship": ["any", "international", "US"],
+    "fields": ["any", "stem", "cs_ai", "engineering", "biomedical", "humanities", "social_sciences"],
+    "host_countries": ["DE"],
+    "funding_summary": "€1,300/month stipend + travel allowance + health insurance for research stays or PhD in Germany",
+    "award_value_usd_est": 25000,
+    "typical_deadline_month": 11,
+    "typical_deadline_day": 1,
+    "deadline_notes": "Exact deadline varies by country of residence (often October-November).",
+    "min_gpa": null,
+    "letters_required": 2,
+    "requires_nomination": false,
+    "url": "https://www.daad.de/en/studying-in-germany/scholarships/daad-funding-programmes/",
+    "summary": "Funds short-term research visits or full doctoral projects at German universities and research institutes (Max Planck, Helmholtz, Fraunhofer).",
+    "tags": ["international", "germany", "research-visit", "phd"],
+    "essay_prompts": [
+      {
+        "name": "Research Proposal & Host Invitation Plan",
+        "prompt": "Detail your research project, timeline, methodology, and why the chosen German host lab is ideal.",
+        "word_limit": 1200,
+        "rubric_criteria": ["scientific quality", "feasibility", "host lab fit"]
+      }
+    ]
+  },
+  {
+    "fellowship_id": "vanier-cgs",
+    "name": "Vanier Canada Graduate Scholarships",
+    "sponsor": "Government of Canada (CIHR / NSERC / SSHRC)",
+    "category": "international_fellowship",
+    "degree_levels": ["masters", "phd"],
+    "citizenship": ["any", "international", "CA", "US"],
+    "fields": ["any", "stem", "cs_ai", "engineering", "biomedical", "humanities", "social_sciences"],
+    "host_countries": ["CA"],
+    "funding_summary": "CAD $50,000/yr for 3 years for doctoral studies at Canadian universities",
+    "award_value_usd_est": 110000,
+    "typical_deadline_month": 10,
+    "typical_deadline_day": 30,
+    "deadline_notes": "Late October national deadline; internal Canadian university nomination deadlines are typically August-September.",
+    "min_gpa": null,
+    "letters_required": 4,
+    "requires_nomination": true,
+    "url": "https://vanier.gc.ca/",
+    "summary": "Canada's premier doctoral scholarship open to Canadian AND international students equally; evaluated on academic excellence, research potential, and leadership.",
+    "tags": ["international", "canada", "phd", "leadership", "nomination-required"],
+    "essay_prompts": [
+      {
+        "name": "Personal Leadership Statement",
+        "prompt": "Describe how your life experiences and leadership go beyond academic achievement to create meaningful community or scholarly impact (2 pages max).",
+        "word_limit": 1000,
+        "rubric_criteria": ["leadership", "research potential", "academic excellence", "impact"]
+      }
+    ]
+  },
+  {
+    "fellowship_id": "msca-doctoral",
+    "name": "Marie Skłodowska-Curie Actions (MSCA) Doctoral Networks",
+    "sponsor": "European Commission (Horizon Europe)",
+    "category": "international_fellowship",
+    "degree_levels": ["masters", "phd"],
+    "citizenship": ["any", "international", "US", "EU"],
+    "fields": ["any", "stem", "cs_ai", "engineering", "biomedical", "humanities", "social_sciences"],
+    "host_countries": ["EU"],
+    "funding_summary": "Full 3-year EU PhD employment salary + mobility & family allowances across European consortia",
+    "award_value_usd_est": 140000,
+    "typical_deadline_month": 0,
+    "typical_deadline_day": 1,
+    "deadline_notes": "Rolling year-round positions posted on EURAXESS; mobility rule requires <12 months in host country over prior 3 years.",
+    "min_gpa": null,
+    "letters_required": 2,
+    "requires_nomination": false,
+    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
+    "summary": "Paid PhD researcher positions across Europe open to all nationalities with built-in international secondments and industry training.",
+    "tags": ["international", "europe", "phd", "rolling", "paid-position"],
+    "essay_prompts": [
+      {
+        "name": "Cover Letter & Research Alignment Statement",
+        "prompt": "Explain how your prior research and technical skills fit the specific MSCA Doctoral Network work package.",
+        "word_limit": 700,
+        "rubric_criteria": ["research fit", "technical skills", "international mobility"]
+      }
+    ]
+  },
+  {
+    "fellowship_id": "google-phd-fellowship",
+    "name": "Google PhD Fellowship",
+    "sponsor": "Google Research",
+    "category": "graduate_fellowship",
+    "degree_levels": ["phd"],
+    "citizenship": ["any", "international", "US"],
+    "fields": ["cs_ai", "engineering"],
+    "host_countries": ["US", "CA", "EU", "UK", "IN", "AU"],
+    "funding_summary": "Full tuition + generous stipend for 2-3 years + Google Research mentor",
+    "award_value_usd_est": 160000,
+    "typical_deadline_month": 5,
+    "typical_deadline_day": 10,
+    "deadline_notes": "Spring (university nomination required in US/Canada/Europe; direct application in some regions).",
+    "min_gpa": null,
+    "letters_required": 3,
+    "requires_nomination": true,
+    "url": "https://research.google/programs-and-events/phd-fellowship/",
+    "summary": "Recognizes outstanding graduate students doing exceptional and innovative research in computer science, AI, systems, and HCI worldwide.",
+    "tags": ["cs", "ai", "phd", "industry-fellowship", "international", "nomination-required"],
+    "essay_prompts": [
+      {
+        "name": "Research Proposal",
+        "prompt": "Outline your PhD research vision, key publications/progress so far, and projected breakthroughs over the next 2-3 years (1-2 pages).",
+        "word_limit": 900,
+        "rubric_criteria": ["research novelty", "technical depth", "publications", "impact"]
+      }
+    ]
+  },
+  {
+    "fellowship_id": "nvidia-graduate-fellowship",
+    "name": "NVIDIA Graduate Fellowship Program",
+    "sponsor": "NVIDIA Research",
+    "category": "graduate_fellowship",
+    "degree_levels": ["phd"],
+    "citizenship": ["any", "international", "US"],
+    "fields": ["cs_ai", "engineering"],
+    "host_countries": ["any", "US", "EU", "CA", "UK"],
+    "funding_summary": "Up to $60,000 research award + required paid summer internship at NVIDIA Research",
+    "award_value_usd_est": 60000,
+    "typical_deadline_month": 9,
+    "typical_deadline_day": 15,
+    "deadline_notes": "Mid-September annually; open globally to PhD students who have completed their first year.",
+    "min_gpa": null,
+    "letters_required": 3,
+    "requires_nomination": false,
+    "url": "https://www.nvidia.com/en-us/research/graduate-fellowships/",
+    "summary": "Supports PhD students worldwide advancing AI, GPU computing, robotics, graphics, autonomous systems, and computer architecture.",
+    "tags": ["ai", "robotics", "systems", "gpu", "phd", "international"],
+    "essay_prompts": [
+      {
+        "name": "Research Summary & Thesis Proposal",
+        "prompt": "Summarize your PhD research problem, methods, results to date, and potential acceleration or computing impact (2 pages max).",
+        "word_limit": 1000,
+        "rubric_criteria": ["innovation", "computing impact", "research progress", "clarity"]
+      }
+    ]
+  },
+  {
+    "fellowship_id": "apple-scholars-aiml",
+    "name": "Apple Scholars in AI/ML PhD Fellowship",
+    "sponsor": "Apple Machine Learning Research",
+    "category": "graduate_fellowship",
+    "degree_levels": ["phd"],
+    "citizenship": ["any", "international", "US"],
+    "fields": ["cs_ai"],
+    "host_countries": ["US", "CA", "UK", "EU"],
+    "funding_summary": "2 years of PhD funding + travel support + Apple ML internship & mentorship",
+    "award_value_usd_est": 140000,
+    "typical_deadline_month": 9,
+    "typical_deadline_day": 20,
+    "deadline_notes": "Early-to-mid fall via participating university nomination.",
+    "min_gpa": null,
+    "letters_required": 3,
+    "requires_nomination": true,
+    "url": "https://machinelearning.apple.com/updates/apple-scholars-aiml",
+    "summary": "Recognizes emerging PhD leaders in machine learning, privacy, on-device AI, vision, speech, and HCI.",
+    "tags": ["ai", "ml", "phd", "international", "nomination-required"],
+    "essay_prompts": [
+      {
+        "name": "Research Statement",
+        "prompt": "Present your doctoral research trajectory, innovation, and collaborative leadership in AI/ML.",
+        "word_limit": 900,
+        "rubric_criteria": ["ml innovation", "research impact", "leadership"]
+      }
+    ]
+  },
+  {
+    "fellowship_id": "goldwater-scholarship",
+    "name": "Barry Goldwater Scholarship",
+    "sponsor": "Barry Goldwater Scholarship and Excellence in Education Foundation",
+    "category": "undergraduate_award",
+    "degree_levels": ["undergrad"],
+    "citizenship": ["US", "US_PR"],
+    "fields": ["stem", "cs_ai", "engineering", "biomedical"],
+    "host_countries": ["US"],
+    "funding_summary": "Up to $7,500/yr for undergraduate sophomores & juniors pursuing STEM research careers",
+    "award_value_usd_est": 15000,
+    "typical_deadline_month": 1,
+    "typical_deadline_day": 31,
+    "deadline_notes": "Last Friday of January (internal university nomination deadlines are typically October-December).",
+    "min_gpa": 3.0,
+    "letters_required": 3,
+    "requires_nomination": true,
+    "url": "https://goldwaterscholarship.gov/",
+    "summary": "The preeminent US undergraduate STEM research award for sophomores and juniors intending to pursue a PhD or MD/PhD.",
+    "tags": ["undergrad", "stem", "research", "nomination-required"],
+    "essay_prompts": [
+      {
+        "name": "Research Essay",
+        "prompt": "Describe a significant STEM research experience, your specific intellectual contribution, methodology, results, and future research direction (3 pages max).",
+        "word_limit": 1400,
+        "rubric_criteria": ["independent contribution", "scientific rigor", "research trajectory"]
+      }
+    ]
+  },
+  {
+    "fellowship_id": "daad-rise-germany",
+    "name": "DAAD RISE Germany (Research Internships in Science and Engineering)",
+    "sponsor": "German Academic Exchange Service (DAAD)",
+    "category": "summer_research",
+    "degree_levels": ["undergrad"],
+    "citizenship": ["any", "international", "US", "CA", "UK"],
+    "fields": ["stem", "cs_ai", "engineering", "biomedical"],
+    "host_countries": ["DE"],
+    "funding_summary": "Monthly living stipend (€934/mo) + travel lump sum + health insurance for 10-12 week summer lab internship in Germany",
+    "award_value_usd_est": 4500,
+    "typical_deadline_month": 11,
+    "typical_deadline_day": 30,
+    "deadline_notes": "Portal opens mid-October and closes end of November for the following summer. Open to undergrads enrolled in US, Canada, UK, or Ireland universities (any citizenship!).",
+    "min_gpa": null,
+    "letters_required": 1,
+    "requires_nomination": false,
+    "url": "https://www.daad.de/rise/en/rise-germany/",
+    "summary": "Matches STEM undergraduates with German doctoral researchers for paid summer lab internships—working language is English.",
+    "tags": ["undergrad", "summer-research", "germany", "international-friendly", "paid"],
+    "essay_prompts": [
+      {
+        "name": "Project Motivation Letter",
+        "prompt": "Explain why you selected this specific German research project, how your coursework/projects prepare you, and what you hope to learn (1 page).",
+        "word_limit": 500,
+        "rubric_criteria": ["project fit", "technical preparation", "motivation"]
+      }
+    ]
+  },
+  {
+    "fellowship_id": "amgen-scholars",
+    "name": "Amgen Scholars Summer Research Program",
+    "sponsor": "Amgen Foundation",
+    "category": "summer_research",
+    "degree_levels": ["undergrad"],
+    "citizenship": ["any", "international", "US", "EU"],
+    "fields": ["biomedical", "stem", "cs_ai"],
+    "host_countries": ["US", "EU", "JP", "AU", "CA"],
+    "funding_summary": "Summer research stipend ($4,500-$6,500) + housing + travel + regional research symposium",
+    "award_value_usd_est": 8000,
+    "typical_deadline_month": 2,
+    "typical_deadline_day": 1,
+    "deadline_notes": "Early February annually (varies slightly across US, Europe, Asia, Canada, and Australia host sites).",
+    "min_gpa": 3.2,
+    "letters_required": 2,
+    "requires_nomination": false,
+    "url": "https://amgenscholars.com/",
+    "summary": "Paid 8-10 week hands-on undergraduate summer research experience at top global universities (MIT, Stanford, Harvard, Cambridge, ETH Zurich, Kyoto, etc.).",
+    "tags": ["undergrad", "summer-research", "biomedical", "computational-biology", "paid"],
+    "essay_prompts": [
+      {
+        "name": "Research Interest & Career Statement",
+        "prompt": "Describe your scientific curiosity, prior lab or project experience, and why pursuing research at this host site advances your PhD/MD-PhD goals.",
+        "word_limit": 700,
+        "rubric_criteria": ["scientific curiosity", "research readiness", "host lab fit"]
+      }
+    ]
+  },
+  {
+    "fellowship_id": "nsf-reu",
+    "name": "NSF Research Experiences for Undergraduates (REU Sites)",
+    "sponsor": "National Science Foundation",
+    "category": "summer_research",
+    "degree_levels": ["undergrad"],
+    "citizenship": ["US", "US_PR"],
+    "fields": ["stem", "cs_ai", "engineering", "biomedical", "social_sciences"],
+    "host_countries": ["US"],
+    "funding_summary": "$6,000-$7,000 summer stipend + campus housing + travel allowance (10 weeks)",
+    "award_value_usd_est": 8500,
+    "typical_deadline_month": 2,
+    "typical_deadline_day": 15,
+    "deadline_notes": "Most REU sites close between late January and early March; search NSF ETAP portal.",
+    "min_gpa": null,
+    "letters_required": 2,
+    "requires_nomination": false,
+    "url": "https://etap.nsf.gov/",
+    "summary": "Hundreds of paid summer research cohorts across US universities specifically welcoming first-time undergraduate researchers and students from smaller colleges.",
+    "tags": ["undergrad", "summer-research", "first-gen-friendly", "stem", "paid"],
+    "essay_prompts": [
+      {
+        "name": "Personal & Research Interest Statement",
+        "prompt": "Describe your academic trajectory, research curiosity, and how participating in this REU site will expand opportunities unavailable at your home institution.",
+        "word_limit": 650,
+        "rubric_criteria": ["research curiosity", "initiative", "program fit"]
+      }
+    ]
+  },
+  {
+    "fellowship_id": "neurips-scholar-award",
+    "name": "NeurIPS Scholar Award (Student Travel & Registration Grant)",
+    "sponsor": "Neural Information Processing Systems Foundation",
+    "category": "travel_grant",
+    "degree_levels": ["undergrad", "masters", "phd", "postdoc"],
+    "citizenship": ["any", "international", "US"],
+    "fields": ["cs_ai"],
+    "host_countries": ["US", "CA", "EU"],
+    "funding_summary": "Conference registration waiver + lodging/travel reimbursement grant for student researchers",
+    "award_value_usd_est": 2000,
+    "typical_deadline_month": 10,
+    "typical_deadline_day": 5,
+    "deadline_notes": "Typically early October following paper/workshop acceptance notifications.",
+    "min_gpa": null,
+    "letters_required": 0,
+    "requires_nomination": false,
+    "url": "https://neurips.cc/",
+    "summary": "Helps students, first-time attendees, and researchers from under-resourced institutions attend NeurIPS.",
+    "tags": ["travel-grant", "ai", "ml", "conference", "international", "financial-aid"],
+    "essay_prompts": [
+      {
+        "name": "Financial Need & Community Impact Statement",
+        "prompt": "Briefly explain your research contribution or learning goals at NeurIPS and why financial support is needed to attend (250 words max).",
+        "word_limit": 250,
+        "rubric_criteria": ["research engagement", "financial need", "community benefit"]
+      }
+    ]
+  },
+  {
+    "fellowship_id": "icml-travel-award",
+    "name": "ICML Financial Aid & Student Travel Grant",
+    "sponsor": "International Conference on Machine Learning",
+    "category": "travel_grant",
+    "degree_levels": ["undergrad", "masters", "phd"],
+    "citizenship": ["any", "international", "US"],
+    "fields": ["cs_ai"],
+    "host_countries": ["US", "EU", "CA"],
+    "funding_summary": "Registration waiver + travel & accommodation stipend for students and authors with financial need",
+    "award_value_usd_est": 1800,
+    "typical_deadline_month": 5,
+    "typical_deadline_day": 20,
+    "deadline_notes": "Usually opens in May right after ICML paper decisions.",
+    "min_gpa": null,
+    "letters_required": 0,
+    "requires_nomination": false,
+    "url": "https://icml.cc/",
+    "summary": "Offsets registration, flights, and hotel costs for student authors, workshop presenters, and underrepresented attendees at ICML.",
+    "tags": ["travel-grant", "ai", "ml", "conference", "international"],
+    "essay_prompts": [
+      {
+        "name": "Attendance & Need Statement",
+        "prompt": "State your role at ICML, how attending advances your research, and your funding gap (250 words max).",
+        "word_limit": 250,
+        "rubric_criteria": ["conference role", "research benefit", "financial need"]
+      }
+    ]
+  },
+  {
+    "fellowship_id": "acl-di-subsidy",
+    "name": "ACL / EMNLP Diversity & Inclusion Student Subsidy",
+    "sponsor": "Association for Computational Linguistics",
+    "category": "travel_grant",
+    "degree_levels": ["undergrad", "masters", "phd"],
+    "citizenship": ["any", "international", "US"],
+    "fields": ["cs_ai", "humanities"],
+    "host_countries": ["any"],
+    "funding_summary": "Registration + membership + travel/childcare/accessibility subsidy for NLP student researchers",
+    "award_value_usd_est": 1500,
+    "typical_deadline_month": 6,
+    "typical_deadline_day": 10,
+    "deadline_notes": "Runs for both ACL (late spring) and EMNLP (early fall) cycles.",
+    "min_gpa": null,
+    "letters_required": 0,
+    "requires_nomination": false,
+    "url": "https://www.aclweb.org/",
+    "summary": "Supports students, first-time attendees, and researchers from underrepresented regions attending ACL/EMNLP/NAACL.",
+    "tags": ["travel-grant", "nlp", "ai", "diversity", "international"],
+    "essay_prompts": [
+      {
+        "name": "Subsidy Justification",
+        "prompt": "Summarize your NLP research interests, conference participation, and financial need (250 words max).",
+        "word_limit": 250,
+        "rubric_criteria": ["nlp engagement", "financial need", "impact"]
+      }
+    ]
+  },
+  {
+    "fellowship_id": "acm-sigchi-marsden",
+    "name": "ACM SIGCHI Gary Marsden Travel Award",
+    "sponsor": "ACM SIGCHI",
+    "category": "travel_grant",
+    "degree_levels": ["undergrad", "masters", "phd"],
+    "citizenship": ["any", "international", "US"],
+    "fields": ["cs_ai", "social_sciences"],
+    "host_countries": ["any"],
+    "funding_summary": "Up to $3,500 toward airfare, hotel, visa, and registration for SIGCHI conferences (CHI, UIST, CSCW)",
+    "award_value_usd_est": 3500,
+    "typical_deadline_month": 0,
+    "typical_deadline_day": 1,
+    "deadline_notes": "Multiple cycles per year (rolling ~2 months before major SIGCHI conferences).",
+    "min_gpa": null,
+    "letters_required": 1,
+    "requires_nomination": false,
+    "url": "https://sigchi.org/awards/gary-marsden-travel-awards/",
+    "summary": "Supports undergraduate/graduate students and early-career HCI researchers from economically developing countries or without institutional travel funding.",
+    "tags": ["travel-grant", "hci", "chi", "rolling", "international"],
+    "essay_prompts": [
+      {
+        "name": "Travel Award Motivation",
+        "prompt": "Explain how attending this SIGCHI conference will shape your HCI research and community (350 words max).",
+        "word_limit": 350,
+        "rubric_criteria": ["hci research fit", "financial need", "community impact"]
+      }
+    ]
+  }
+]
